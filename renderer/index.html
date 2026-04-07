@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Devine le Nombre</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+    }
+
+    input, button {
+      padding: 8px;
+      margin: 5px 0;
+    }
+
+    .error {
+      color: red;
+      font-weight: bold;
+    }
+
+    .success {
+      color: green;
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Devine le Nombre</h1>
+  <p>Choisis un nombre entre 1 et 100</p>
+
+  <input id="guessInput" type="number" min="1" max="100" placeholder="Entre un nombre" />
+  <button id="checkBtn">Vérifier</button>
+  <button id="newGameBtn">Nouvelle partie</button>
+
+  <p>Nombre d'essais : <span id="attemptCount">0</span></p>
+  <p id="message"></p>
+
+  <h2>Historique des tentatives</h2>
+  <ul id="historyList"></ul>
+
+  <h2>Enregistrer le score</h2>
+  <input id="playerName" type="text" placeholder="Entre ton nom" />
+  <button id="saveScoreBtn">Sauvegarder le score</button>
+
+  <h2>Top 5 des scores</h2>
+  <ul id="scoreList"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>

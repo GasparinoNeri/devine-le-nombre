@@ -1,0 +1,16 @@
+{
+  "name": "devine-le-nombre",
+  "version": "1.0.0",
+  "description": "Projet Electron - Devine le Nombre",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^41.1.1"
+  }
+}
